@@ -1,6 +1,13 @@
-flask
-flask-cors
+fastapi
+uvicorn
+python-multipart
 tensorflow
-opencv-python
 numpy
+pandas
 scikit-learn
+opencv-python
+Pillow
+matplotlib
+seaborn
+jupyter
+notebook
